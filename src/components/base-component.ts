@@ -1,4 +1,3 @@
-namespace App {
   // Component Base Class
   export abstract class Component<
     T extends HTMLElement,
@@ -43,4 +42,3 @@ namespace App {
     abstract configure(): void;
     abstract renderContent(): void;
   }
-}

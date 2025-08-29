@@ -1,4 +1,3 @@
-namespace App {
   // Validation - supported properties (type or interface possible - for objects interface preferable)
   export interface Validatable {
     value: string | number;
@@ -43,4 +42,3 @@ namespace App {
     }
     return isValid;
   }
-}

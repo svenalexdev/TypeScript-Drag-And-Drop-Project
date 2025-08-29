@@ -1,4 +1,3 @@
-namespace App {
   // autobind decorator (instead of calling bind() manually - can be used across project now)
   export function autobind(_: any, _2: string, descriptor: PropertyDescriptor) {
     const originalMethod = descriptor.value;
@@ -11,4 +10,3 @@ namespace App {
     };
     return adjDescriptor;
   }
-}
